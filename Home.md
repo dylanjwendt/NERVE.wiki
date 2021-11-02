@@ -60,7 +60,13 @@ Here are the parts you may have to touch:
 
 Unlike in other game frameworks, the code you write for your game in Demo is more declarative in nature. You define actors and their interactions; each interaction has a specific interaction range. The NERVE engine will automatically execute these interactions when actors come within that range of each other.
 
-For example, if you wanted an entity to track an object, you would not query the world state to find the closest actor. Instead you would define an interaction such that if another entity is within range, you edit your own entity's velocity vector. You can find existing examples in the Demo.
+For example, if you wanted an entity to track an object, you would not query the world state to find the closest actor. Instead you would define an interaction such that if another entity is within range, you edit your own entity's velocity vector. You can find existing examples in the Demo. 
+
+* Adding an actor to the NERVE framework is done by extending Actor and configuring some properties in the constructor. Any other custom functionality can be done by adding more methods.
+* Adding an interaction is done by extending Interaction and overriding the trigger method. Further setup can also be done in the constructor.
+* Adding new inputs is by adding more if/else statements to the client input handler and the engine input handler
+* Making a game is done by a combination of the above three!
+
 
 ## API Documentation
 
