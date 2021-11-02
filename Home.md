@@ -64,3 +64,8 @@ Unlike in other game frameworks, the code you write for your game in Demo is mor
 
 For example, if you wanted an entity to track an object, you would not query the world state to find the closest actor. Instead you would define an interaction such that if another entity is within range, you edit your own entity's velocity vector. You can find existing examples in the Demo.
 
+## API Documentation
+
+You can peruse the API docs here: https://dylanjwendt.github.io/NERVE/modules.html
+
+(PS: all of these docs already show up through Intellisense)
