@@ -1,6 +1,6 @@
 NERVE provides basic localization functions that you can use to add support for multiple languages to your game. This tutorial will show you how to do so.
 
-## 1) Write your translations.
+## 1) Write your translations
 
 By default, NERVE will look on the path `/res/lang` on the same server, though you can override this if you want. Wherever you store your translations, create a `.txt` file for each language. We recommend that you name these files using an ISO language code, an underscore, and an ISO country code; for example, "en_US", "en_GB", "fr_FR", or "de_DE". While this is our recommendation, you can use whatever name you want, such as "english", "french", "german".
 
@@ -48,9 +48,9 @@ console.log(localize("tutorial.substitions", "World", "How are you?"))
 ```
 
 Some extra notes:
-- NERVE substitutes left to right and does not actually look at the number. So whether your translation is "%3 %2 %1" or "%0 %0 %0", it will still get filled out left to right
-- NERVE does not check your substitutions; it's up to you to ensure that there are exactly enough substitutions to fill out the translation
-- If you want a percentage in your translation but not a substitution, you can escape it with a backslash; for example, "\%100 power"
+- NERVE substitutes left to right and does not actually look at the number. So whether your translation is "%3 %2 %1" or "%0 %0 %0", it will still get filled out left to right.
+- NERVE does not check your substitutions; it's up to you to ensure that there are exactly enough substitutions to fill out the translation.
+- If you want a percentage in your translation but not a substitution, you can escape it with a backslash; for example, "\%100 power".
 
 
 
