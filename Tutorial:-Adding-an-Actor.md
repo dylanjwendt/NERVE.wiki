@@ -1,5 +1,5 @@
 # 1) The setup
-1. Create a new file inside the `Demo/actors` directory. You should name it NameOfYourActor.ts
+1. Create a new file inside the `Demo/src/actors` directory. You should name it NameOfYourActor.ts
 2. In this file, you export a class that extends Actor. You can set several properties in the constructor modify the behavior of your actor.
 ```typescript
 import { Actor, Engine } from "nerve-engine";
