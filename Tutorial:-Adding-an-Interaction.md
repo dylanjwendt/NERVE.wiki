@@ -1,3 +1,5 @@
+## Step-By-Step
+
 1. Create a new file inside the Demo>src>Interactions directory
 2. In this file, include { ActorInteraction } from "nerve-engine";
 3. Create a class in this file with the following style: export default class <class-name> extends ActorInteraction
@@ -6,7 +8,7 @@
 
 this.addInteraction(new <class-name>());
 
-Trigger explanation:
+## Trigger explanation:
 
 The trigger command occurs whenever two objects come into contact with one another.
 
